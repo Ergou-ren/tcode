@@ -1,0 +1,17 @@
+[package]
+name = "ide_app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ide_core = { path = "../core" }
+ide_tui = { path = "../tui" }
+ide_modules = { path = "../modules" }
+ratatui = "0.28"
+crossterm = "0.28"
+tree-sitter = "0.23"
+tree-sitter-rust = "0.23"
+tree-sitter-python = "0.23.6"
+tree-sitter-c = "0.23.1"
+tree-sitter-cpp = "0.23.1"
+serde_json = "1.0"
